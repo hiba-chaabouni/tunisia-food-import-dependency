@@ -55,6 +55,13 @@ Price ratio = (import value ÷ import weight) ÷ world benchmark price. Import v
 ---
  
 ## Data
+
+```
+├── raw/          original downloads (UN Comtrade, World Bank)
+├── prepared/     model-ready tables
+├── dashboard/    Power BI report, theme and background
+└── archive/      earlier working files
+```
  
 ### raw/ (original downloads)
  
@@ -72,7 +79,23 @@ Price ratio = (import value ÷ import weight) ÷ world benchmark price. Import v
 | `Dim_Product.csv` | Product dimension (HS code, category, benchmark) |
 | `Dim_Country.csv` | Partner dimension (ISO, region, EU, AfCFTA, Black Sea, supplier group) |
 | `AnswerKey_WorldPrice_long.csv` | World Bank monthly prices in long format (USD per tonne) |
- 
+| `Fact_Export.csv` | Partner-reported exports to Tunisia (2024-2025), used for the data check |
+| `Dimensions_Country_Product.xlsx` | Workbook the Power BI model loads `Dim_Country` and `Dim_Product` from |
+
+### dashboard/
+
+| File | Description |
+|---|---|
+| `Tunisia_Imports.pbix` | Power BI report: Spending, Supplier Risk and Prices pages |
+| `theme/theme.json` | Report theme (colours, fonts, rounded cards) |
+| `theme/Tunisia_Background.png` | Page background with the sidebar |
+
+To refresh the report, point the data sources to your local copies of the `raw/` and `prepared/` files (Home → Data source settings → Change source).
+
+### archive/
+
+Earlier working `.pbix` files, kept for reference only.
+
 **Supplier groups:** EU, Black Sea, Americas, Africa & Middle East, Other, Unspecified.
  
 **Sources:** [UN Comtrade Database](https://comtradeplus.un.org/) · [World Bank Pink Sheet](https://www.worldbank.org/en/research/commodity-markets)

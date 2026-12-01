@@ -1,0 +1,58 @@
+{
+  "name": "Tunisia Imports - Amber Dark Sidebar",
+  "dataColors": ["#F28C28", "#1C1C1E", "#B4B2A9", "#F5C26B", "#2A78D6", "#E34948", "#8A8780", "#FBE3C4"],
+  "background": "#FFFFFF",
+  "foreground": "#1C1C1E",
+  "tableAccent": "#F28C28",
+  "good": "#1F9D55",
+  "neutral": "#B4B2A9",
+  "bad": "#E34948",
+  "maximum": "#F28C28",
+  "center": "#F5C26B",
+  "minimum": "#FBE3C4",
+  "textClasses": {
+    "callout": { "fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#1C1C1E" },
+    "title":   { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1C1C1E" },
+    "header":  { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1C1C1E" },
+    "label":   { "fontSize": 10, "fontFace": "Segoe UI", "color": "#6B6A65" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#ECEBE7" } }, "radius": 14 }],
+        "dropShadow": [{ "show": false }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#1C1C1E" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }],
+        "valueAxis": [{ "gridlineShow": true, "gridlineColor": { "solid": { "color": "#ECEBE7" } }, "gridlineStyle": "dotted", "labelColor": { "solid": { "color": "#8A8780" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#8A8780" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#6B6A65" } }, "fontSize": 9 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F4F2" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E9E8E4" } }, "transparency": 0 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E2DD" } }, "radius": 10 }],
+        "header": [{ "show": false }],
+        "items": [{ "fontColor": { "solid": { "color": "#1C1C1E" } }, "fontSize": 10 }]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}
